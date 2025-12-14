@@ -21,4 +21,4 @@ else
     Console.WriteLine("Ты несовершеннолетний(яя). Поздравляю!");
 }
 
-Console.WriteLine("\nНажмите любую клавишу для выхода...");
+Console.WriteLine("\nНажмите любую клавишу");
