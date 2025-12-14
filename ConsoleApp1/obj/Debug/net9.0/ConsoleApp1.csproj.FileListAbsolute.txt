@@ -1,0 +1,14 @@
+E:\Ибраев\УП_02_021\ConsoleApp1\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.exe
+E:\Ибраев\УП_02_021\ConsoleApp1\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.deps.json
+E:\Ибраев\УП_02_021\ConsoleApp1\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.runtimeconfig.json
+E:\Ибраев\УП_02_021\ConsoleApp1\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.dll
+E:\Ибраев\УП_02_021\ConsoleApp1\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.pdb
+E:\Ибраев\УП_02_021\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+E:\Ибраев\УП_02_021\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.AssemblyInfoInputs.cache
+E:\Ибраев\УП_02_021\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.AssemblyInfo.cs
+E:\Ибраев\УП_02_021\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+E:\Ибраев\УП_02_021\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.dll
+E:\Ибраев\УП_02_021\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\refint\ConsoleApp1.dll
+E:\Ибраев\УП_02_021\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.pdb
+E:\Ибраев\УП_02_021\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.genruntimeconfig.cache
+E:\Ибраев\УП_02_021\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\ref\ConsoleApp1.dll
