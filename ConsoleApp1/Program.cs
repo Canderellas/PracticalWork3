@@ -14,11 +14,11 @@ Console.WriteLine($"Тебе {age} лет.");
 
 if (age >= 18)
 {
-    Console.WriteLine("Ты совершеннолетний(яя).");
+    Console.WriteLine("Ты совершеннолетний(яя). Соболезную!");
 }
 else
 {
-    Console.WriteLine("Ты несовершеннолетний(яя).");
+    Console.WriteLine("Ты несовершеннолетний(яя). Поздравляю!");
 }
 
 Console.WriteLine("\nНажмите любую клавишу для выхода...");
